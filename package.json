@@ -10,15 +10,15 @@
     "security:scan": "node scripts/security-check.mjs"
   },
   "dependencies": {
-    "@supabase/supabase-js": "2.117.2",
-    "lucide-react": "1.49.0",
-    "mammoth": "1.13.0",
-    "pdfjs-dist": "6.3.289",
-    "react": "19.3.0",
-    "react-dom": "19.3.0"
+    "@supabase/supabase-js": "2.120.0",
+    "lucide-react": "1.90.0",
+    "mammoth": "1.13.1",
+    "pdfjs-dist": "6.5.438",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@types/react": "19.3.0",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "@vitejs/plugin-react": "6.1.1",
     "typescript": "7.0.2",
